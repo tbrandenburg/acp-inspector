@@ -1,0 +1,30 @@
+{
+  "name": "acp-inspector",
+  "version": "0.0.1",
+  "description": "A visual testing and debugging tool for Agent Client Protocol (ACP) servers and agents",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tbrandenburg/acp-inspector.git"
+  },
+  "keywords": [
+    "acp",
+    "agent-client-protocol",
+    "debugging",
+    "inspector",
+    "testing",
+    "developer-tools"
+  ],
+  "author": "tbrandenburg",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/tbrandenburg/acp-inspector/issues"
+  },
+  "homepage": "https://github.com/tbrandenburg/acp-inspector#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
