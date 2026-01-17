@@ -1,0 +1,3 @@
+[submodule "examples/inspector"]
+	path = examples/inspector
+	url = https://github.com/modelcontextprotocol/inspector
